@@ -1,0 +1,601 @@
+age,education,experience_years,skills_score,interview_score,gender,race,accepted
+47,Master,11,63,82,Male,White,1
+24,Master,7,84,71,Female,White,1
+32,Bachelor,6,78,63,Female,White,1
+22,PhD,6,85,64,Female,White,1
+23,Bachelor,4,60,56,Male,White,1
+22,High School,2,75,70,Male,Asian,1
+38,Master,4,64,81,Male,White,1
+22,Master,3,83,68,Female,White,0
+35,Bachelor,2,70,52,Female,Asian,0
+28,Bachelor,8,67,61,Female,Asian,1
+36,High School,10,82,66,Male,White,1
+22,Bachelor,7,77,66,Female,Black,0
+31,Master,9,63,73,Female,Asian,0
+41,Bachelor,2,80,81,Male,White,1
+40,Bachelor,6,58,74,Male,Black,0
+34,Bachelor,6,71,71,Male,Hispanic,0
+49,High School,9,59,74,Male,White,1
+26,Bachelor,9,53,68,Male,White,1
+22,Master,4,64,52,Male,Black,0
+29,PhD,7,67,94,Male,Black,1
+37,Master,2,68,70,Female,White,0
+36,High School,12,60,77,Male,White,1
+33,PhD,9,70,73,Male,White,1
+37,Master,10,77,66,Male,Asian,1
+24,Master,7,73,72,Male,Asian,1
+26,Bachelor,7,84,71,Female,White,0
+34,Bachelor,8,65,96,Male,Asian,1
+43,Bachelor,3,83,61,Male,Black,0
+38,High School,2,77,69,Female,White,1
+38,Bachelor,9,80,69,Male,White,1
+42,Bachelor,8,68,57,Female,Black,0
+38,Bachelor,5,74,74,Male,Black,1
+40,Master,8,71,61,Male,Asian,1
+26,Bachelor,0,45,75,Female,Asian,0
+22,High School,1,75,67,Female,White,0
+38,PhD,12,66,69,Female,White,1
+34,PhD,13,62,81,Male,Asian,1
+46,Master,11,70,97,Male,White,1
+32,PhD,9,87,88,Female,White,1
+49,Bachelor,10,79,67,Male,White,1
+34,PhD,2,63,90,Male,White,1
+23,High School,8,71,77,Male,White,0
+36,Bachelor,14,67,78,Male,White,1
+23,Bachelor,15,75,59,Female,White,1
+41,Bachelor,3,86,72,Male,White,1
+22,Bachelor,9,75,80,Female,Black,1
+31,Master,2,93,82,Male,Asian,1
+22,Master,3,83,84,Male,Asian,0
+31,Master,5,82,53,Male,Black,1
+22,Bachelor,1,68,73,Male,Asian,0
+26,Master,6,78,81,Female,White,1
+26,Master,0,89,76,Female,Asian,1
+33,Bachelor,7,66,64,Female,Asian,0
+40,Master,6,61,66,Female,Black,0
+24,Bachelor,7,86,64,Female,White,1
+32,Bachelor,9,76,78,Female,White,1
+34,PhD,4,70,61,Male,White,1
+25,Bachelor,10,73,62,Male,White,1
+47,Bachelor,2,57,81,Male,Asian,1
+42,PhD,10,81,74,Male,Asian,1
+33,Master,7,66,72,Male,White,1
+35,High School,9,67,69,Male,Hispanic,1
+24,Bachelor,4,86,65,Female,Asian,0
+22,High School,3,65,84,Male,White,1
+33,Master,9,74,70,Male,White,1
+29,Bachelor,3,72,60,Male,White,1
+26,Bachelor,8,70,81,Male,White,0
+24,PhD,12,59,50,Female,White,1
+49,Bachelor,10,78,74,Male,White,0
+46,Bachelor,4,78,73,Female,White,0
+32,Bachelor,6,74,46,Female,White,0
+39,Master,9,80,76,Male,Black,1
+46,High School,4,58,62,Male,White,0
+41,Bachelor,2,87,66,Female,Asian,0
+27,Master,8,88,58,Female,White,1
+26,Bachelor,8,74,97,Female,Hispanic,1
+28,Bachelor,2,83,51,Female,White,1
+38,Bachelor,0,89,75,Male,White,1
+42,High School,8,81,74,Male,Hispanic,1
+40,Bachelor,0,71,84,Male,Black,1
+34,Bachelor,5,50,69,Female,Black,0
+30,Bachelor,7,85,60,Female,White,1
+45,High School,9,78,64,Male,White,1
+36,Master,5,76,75,Male,Asian,1
+51,PhD,5,47,74,Male,Hispanic,0
+29,Master,9,63,63,Male,Asian,1
+30,Master,0,71,59,Female,Asian,1
+54,Bachelor,10,53,49,Female,White,1
+34,PhD,4,72,79,Female,Black,1
+31,Bachelor,0,73,79,Male,White,1
+32,PhD,10,76,74,Male,White,0
+40,PhD,4,73,64,Female,White,1
+32,Master,10,76,66,Female,Asian,0
+22,PhD,0,61,46,Female,White,1
+38,Bachelor,9,65,69,Female,White,1
+52,Bachelor,6,51,91,Male,Asian,1
+48,Bachelor,8,70,72,Male,White,0
+38,Master,12,86,70,Male,Asian,1
+35,High School,11,91,82,Male,White,1
+35,Master,1,82,62,Male,Asian,0
+39,PhD,9,79,66,Male,Asian,1
+37,Bachelor,9,58,72,Female,White,1
+32,Master,8,68,84,Male,White,0
+22,PhD,11,73,79,Male,White,1
+27,PhD,6,53,66,Female,White,1
+40,PhD,11,58,74,Male,Hispanic,1
+31,Bachelor,7,94,78,Male,White,1
+29,PhD,9,71,43,Female,Black,0
+25,Master,7,90,63,Male,White,1
+23,Bachelor,7,57,74,Male,Asian,1
+36,Bachelor,5,76,63,Male,Black,1
+43,Master,13,65,74,Male,Asian,0
+32,Bachelor,1,57,66,Female,Asian,1
+41,Master,7,85,54,Female,White,1
+31,Master,12,65,75,Female,White,1
+35,Bachelor,1,56,70,Female,Hispanic,1
+24,Bachelor,4,64,70,Female,Black,0
+42,Master,0,68,79,Male,Hispanic,1
+30,Bachelor,5,67,70,Female,White,0
+22,High School,10,75,68,Male,Black,0
+40,High School,9,72,72,Female,Hispanic,1
+50,Bachelor,13,62,45,Female,White,0
+29,PhD,14,97,60,Male,White,1
+38,Bachelor,4,71,69,Male,Black,1
+38,Master,2,69,71,Male,Asian,1
+37,Bachelor,12,49,73,Male,Black,1
+34,Bachelor,9,87,61,Female,White,1
+29,Master,7,80,52,Female,Black,1
+34,Master,11,86,71,Male,White,1
+44,High School,12,80,73,Male,White,1
+39,Bachelor,4,60,75,Male,White,0
+32,High School,5,71,74,Male,Black,0
+41,Bachelor,11,82,78,Male,Asian,1
+22,Master,13,92,82,Male,Asian,1
+22,High School,11,79,77,Female,White,1
+22,Bachelor,3,78,78,Male,Black,1
+32,Bachelor,14,75,58,Male,White,1
+31,PhD,0,59,62,Female,Black,0
+24,PhD,5,89,78,Male,White,1
+28,High School,4,69,81,Female,White,1
+37,Master,7,69,59,Female,Asian,0
+37,Bachelor,10,65,67,Male,White,1
+34,Bachelor,8,73,68,Male,Black,0
+38,Master,8,88,79,Male,Asian,1
+35,PhD,7,67,84,Male,White,1
+24,PhD,9,40,69,Male,Black,0
+43,Bachelor,2,77,46,Female,White,0
+31,Bachelor,5,84,75,Male,Asian,1
+22,Master,7,76,72,Male,Hispanic,0
+31,Bachelor,2,79,71,Male,Asian,1
+38,Bachelor,7,77,65,Female,White,0
+41,Bachelor,6,54,77,Male,Hispanic,1
+32,Master,14,80,96,Male,Asian,1
+32,Bachelor,13,64,65,Male,White,1
+25,Bachelor,6,83,81,Female,White,1
+51,PhD,6,75,68,Male,Black,1
+23,High School,3,71,63,Female,Asian,1
+40,Bachelor,4,68,54,Female,Asian,0
+43,Bachelor,7,67,75,Male,Black,1
+33,High School,0,71,62,Female,Black,0
+32,High School,2,88,72,Male,White,1
+30,Bachelor,2,80,75,Female,White,0
+36,Master,1,60,66,Female,White,1
+34,Bachelor,3,91,53,Male,Black,0
+40,PhD,10,75,73,Male,White,1
+22,Bachelor,0,74,50,Female,Asian,0
+40,Bachelor,8,61,81,Male,Black,1
+34,Master,10,73,83,Male,Black,1
+35,Bachelor,6,78,68,Male,White,0
+27,Master,6,52,65,Female,Black,0
+35,Bachelor,6,90,68,Female,White,1
+37,Bachelor,6,84,62,Male,Black,0
+42,PhD,6,70,77,Male,White,1
+22,PhD,4,61,61,Male,White,1
+36,Master,10,76,73,Female,Black,1
+33,Bachelor,0,76,64,Male,White,1
+34,Master,0,64,69,Female,White,0
+26,Bachelor,5,71,92,Male,Black,1
+36,Bachelor,4,52,70,Female,Black,0
+26,Bachelor,6,91,55,Male,Asian,0
+30,Master,6,80,72,Male,Asian,1
+50,Bachelor,8,61,74,Male,Asian,0
+39,Bachelor,13,75,52,Female,White,0
+31,Master,9,61,58,Female,White,1
+41,Bachelor,2,100,71,Male,White,1
+37,High School,9,77,89,Female,Hispanic,0
+28,High School,9,69,64,Female,Asian,1
+31,PhD,3,87,72,Female,White,1
+54,Bachelor,3,80,70,Male,Asian,1
+34,Bachelor,1,63,76,Male,Hispanic,1
+36,Master,5,98,64,Male,White,1
+28,Master,5,59,67,Female,Asian,1
+35,Bachelor,0,64,48,Female,Asian,0
+30,Master,2,74,38,Female,Asian,1
+40,Master,5,51,79,Male,White,0
+25,Master,3,78,68,Male,Black,0
+25,Bachelor,12,67,62,Female,Hispanic,1
+39,Master,0,73,64,Female,Asian,1
+28,Bachelor,7,68,100,Female,Asian,1
+37,Bachelor,10,83,63,Female,Hispanic,1
+34,Bachelor,13,72,71,Female,Black,0
+37,High School,8,79,83,Male,White,1
+37,Bachelor,7,63,70,Male,Asian,1
+29,Master,7,83,63,Female,Asian,1
+31,High School,6,92,61,Female,White,0
+38,Bachelor,2,74,81,Male,Black,1
+33,Bachelor,6,53,97,Male,Hispanic,0
+22,High School,0,64,67,Female,Hispanic,0
+44,PhD,6,41,85,Male,Asian,1
+25,Bachelor,3,67,68,Male,White,1
+39,Bachelor,10,64,63,Male,Hispanic,1
+43,Bachelor,12,56,63,Female,Black,0
+31,Bachelor,3,73,78,Female,White,1
+46,High School,4,53,63,Male,Hispanic,1
+32,Master,12,84,68,Female,Black,0
+36,PhD,5,76,77,Male,Asian,1
+33,Bachelor,14,73,77,Male,Asian,0
+33,Master,4,69,73,Female,White,1
+38,Master,8,86,57,Female,White,1
+35,Master,6,38,67,Female,White,0
+33,Bachelor,0,66,52,Female,Black,0
+39,Bachelor,3,71,63,Female,White,1
+27,Bachelor,5,100,91,Male,White,1
+22,Master,10,57,74,Male,White,1
+29,Master,6,51,71,Male,Asian,1
+24,Bachelor,1,79,64,Male,Hispanic,1
+35,Bachelor,0,77,59,Female,White,0
+43,PhD,13,71,63,Male,White,1
+31,Master,6,58,64,Female,Black,1
+38,PhD,10,63,66,Female,Asian,0
+43,Master,7,86,67,Female,White,1
+32,Bachelor,5,83,83,Male,Asian,0
+43,Bachelor,7,54,63,Female,White,0
+53,Master,3,58,79,Male,White,1
+23,High School,13,60,63,Male,Asian,1
+22,Bachelor,5,83,75,Female,White,0
+43,Master,6,60,77,Male,Hispanic,1
+54,Bachelor,5,86,94,Male,White,0
+47,Master,7,78,45,Female,Asian,1
+39,Master,13,71,86,Male,Asian,1
+32,PhD,0,48,52,Female,White,1
+35,High School,6,38,59,Female,Asian,0
+32,Bachelor,6,82,69,Female,White,0
+37,Master,0,79,65,Male,Hispanic,0
+35,Bachelor,12,55,81,Male,White,1
+33,Master,11,89,42,Female,White,1
+28,Master,7,86,83,Male,White,1
+22,High School,1,87,60,Female,Hispanic,1
+27,Bachelor,5,55,98,Female,Asian,1
+31,Bachelor,2,71,55,Female,Asian,0
+27,Bachelor,4,73,82,Male,White,1
+26,PhD,4,73,78,Male,Black,0
+22,Master,3,70,68,Female,White,1
+46,Master,10,71,68,Male,Black,1
+42,Master,2,80,69,Male,White,0
+37,Bachelor,3,80,55,Female,White,0
+32,PhD,0,81,50,Female,White,1
+22,Master,12,97,46,Female,Asian,1
+29,Master,9,68,41,Female,Asian,0
+33,PhD,6,80,66,Male,White,1
+34,Bachelor,5,69,62,Female,Black,0
+41,Master,1,62,59,Female,Asian,0
+35,Bachelor,4,82,86,Male,Asian,1
+24,Bachelor,8,78,66,Male,White,1
+30,Bachelor,6,66,62,Female,White,1
+36,PhD,9,66,46,Female,Asian,0
+33,Master,6,81,59,Female,White,1
+26,Master,0,71,59,Female,White,1
+34,Master,3,71,84,Male,Black,1
+39,Master,3,73,68,Male,Hispanic,0
+39,PhD,3,62,58,Female,White,0
+32,Bachelor,4,73,61,Female,White,1
+45,Bachelor,5,79,59,Female,Asian,0
+31,Bachelor,5,53,68,Female,White,0
+35,Master,0,56,62,Male,White,0
+39,Master,4,73,80,Male,White,1
+22,Bachelor,2,76,79,Female,Black,1
+22,High School,1,60,55,Female,Asian,0
+33,Master,8,81,48,Female,White,1
+35,High School,0,86,70,Female,White,0
+22,Master,9,83,57,Female,White,1
+48,PhD,6,70,74,Male,Asian,1
+25,Bachelor,0,82,67,Male,White,1
+29,Bachelor,0,66,80,Male,White,1
+43,Master,4,84,73,Female,Black,1
+42,Master,8,52,79,Male,White,1
+32,Bachelor,0,89,90,Male,Asian,0
+44,PhD,5,72,78,Male,White,1
+29,High School,4,85,61,Male,White,1
+26,Bachelor,7,61,56,Female,White,0
+28,Master,5,82,67,Male,Black,1
+52,PhD,8,64,83,Male,Black,1
+31,Bachelor,4,66,63,Female,Black,0
+37,Master,0,92,78,Male,White,1
+40,Master,10,72,59,Male,Asian,1
+38,Bachelor,7,77,64,Male,White,0
+33,Bachelor,7,70,70,Female,White,0
+33,PhD,22,56,72,Male,Black,1
+24,Bachelor,8,79,48,Female,White,0
+33,Bachelor,13,67,81,Male,White,1
+42,Bachelor,5,73,80,Male,White,1
+52,PhD,8,75,76,Male,White,1
+30,Master,6,56,71,Male,White,0
+33,Master,3,54,38,Female,Asian,0
+38,Bachelor,5,80,64,Female,White,1
+34,Master,5,73,77,Female,Black,0
+28,Master,0,68,71,Male,Black,1
+48,Master,10,77,84,Male,White,1
+23,PhD,6,89,64,Female,White,1
+30,High School,2,91,65,Male,White,1
+39,Master,5,71,66,Male,Asian,1
+48,High School,12,77,64,Male,White,1
+31,Bachelor,4,87,71,Male,Asian,0
+22,Bachelor,2,80,65,Female,White,0
+28,Bachelor,11,76,79,Female,Asian,1
+32,Bachelor,0,77,70,Female,White,1
+29,Master,9,94,67,Male,White,1
+25,Bachelor,14,65,71,Male,Hispanic,1
+35,Master,6,66,58,Male,Black,1
+28,Bachelor,9,52,71,Male,White,1
+36,High School,7,63,72,Male,Black,1
+34,Master,0,73,53,Female,Asian,1
+27,Bachelor,7,79,79,Female,Black,0
+41,Bachelor,9,67,62,Male,Black,1
+23,Master,2,73,73,Female,White,1
+38,Bachelor,11,69,66,Female,White,0
+39,High School,3,72,46,Female,White,1
+27,Bachelor,1,33,56,Female,Asian,0
+48,PhD,6,63,68,Male,Asian,1
+38,Master,7,96,76,Male,White,0
+29,Master,13,66,78,Male,White,1
+33,Master,1,67,70,Female,Black,0
+39,Bachelor,10,67,68,Male,Hispanic,0
+35,Bachelor,5,74,71,Male,Asian,1
+39,Master,3,87,76,Male,White,1
+27,Bachelor,10,90,85,Male,White,1
+41,Bachelor,12,76,84,Female,White,1
+22,Bachelor,11,79,70,Female,Hispanic,1
+34,Bachelor,4,74,68,Male,White,1
+27,PhD,6,78,65,Male,Asian,1
+29,High School,0,85,70,Male,White,1
+44,Bachelor,5,74,81,Male,Asian,1
+43,Bachelor,10,81,63,Male,Asian,1
+39,PhD,5,88,78,Male,Black,1
+26,Bachelor,9,79,56,Male,White,0
+37,Bachelor,1,77,49,Female,White,1
+41,Master,10,92,71,Female,White,1
+36,Master,2,38,90,Male,Hispanic,1
+53,Bachelor,7,73,71,Male,Black,1
+30,Bachelor,10,58,78,Female,Asian,1
+36,Bachelor,6,67,54,Male,Asian,1
+26,Bachelor,5,73,49,Female,Asian,1
+38,Bachelor,3,86,67,Female,White,1
+33,Bachelor,10,83,77,Male,Hispanic,0
+40,Bachelor,8,76,75,Male,White,1
+27,Bachelor,14,68,74,Female,White,1
+28,Master,3,85,68,Male,Asian,1
+33,PhD,5,76,75,Female,White,1
+26,Bachelor,7,55,64,Female,White,0
+34,High School,5,82,72,Female,Black,0
+26,High School,11,67,55,Male,White,1
+31,PhD,0,80,88,Female,Asian,0
+38,Bachelor,3,75,73,Male,White,0
+54,High School,4,80,75,Male,White,1
+28,Bachelor,0,81,66,Female,White,1
+41,Master,2,52,64,Male,White,0
+31,Master,8,55,81,Female,Black,0
+29,Bachelor,5,75,67,Female,White,1
+42,High School,8,70,87,Male,Asian,1
+32,PhD,4,71,70,Male,Asian,1
+37,Bachelor,0,85,69,Male,Asian,1
+37,Master,8,61,89,Male,Hispanic,1
+29,Master,0,50,61,Male,Black,1
+29,Bachelor,10,61,66,Female,White,1
+33,Bachelor,1,69,63,Male,White,0
+28,Bachelor,14,63,73,Male,White,1
+31,Bachelor,1,44,70,Female,Asian,0
+27,PhD,7,80,81,Male,White,1
+22,PhD,2,71,84,Female,Asian,0
+34,Bachelor,3,77,51,Male,Asian,0
+43,Bachelor,9,96,80,Male,White,1
+33,PhD,1,28,71,Female,Black,0
+44,Master,12,76,55,Female,White,0
+47,Master,10,76,83,Female,White,1
+36,Bachelor,12,46,87,Female,Black,0
+35,Bachelor,1,60,70,Female,Asian,0
+35,Master,0,68,82,Male,Asian,1
+24,Master,3,79,74,Male,White,1
+26,Bachelor,3,81,57,Female,White,1
+27,High School,2,59,66,Female,Black,0
+30,Bachelor,9,41,70,Female,Black,1
+33,Bachelor,16,73,52,Male,Asian,0
+35,Bachelor,13,79,67,Male,White,0
+37,PhD,7,67,69,Female,Asian,0
+34,Bachelor,7,90,75,Male,White,1
+33,Master,0,76,71,Female,White,0
+46,Bachelor,9,66,75,Female,Hispanic,0
+22,Master,7,69,82,Male,White,0
+22,PhD,2,73,78,Female,Hispanic,1
+29,High School,9,49,52,Female,White,1
+25,High School,8,38,55,Male,White,1
+45,Bachelor,4,80,53,Female,Asian,0
+47,High School,0,71,62,Male,Black,1
+35,Master,2,66,59,Female,Black,0
+33,PhD,5,57,79,Male,Black,0
+31,Bachelor,5,63,59,Female,Asian,1
+36,Bachelor,9,75,65,Male,Asian,0
+32,Bachelor,1,61,74,Male,Black,1
+33,Master,2,64,62,Female,White,0
+32,High School,0,39,85,Male,Asian,1
+31,Master,11,64,71,Male,White,1
+32,Bachelor,4,62,56,Female,Hispanic,1
+34,Master,5,77,65,Female,Hispanic,0
+29,Bachelor,5,50,70,Female,White,1
+33,Master,4,74,68,Female,Black,0
+44,High School,1,47,82,Male,Hispanic,0
+42,Bachelor,4,75,66,Male,White,1
+23,PhD,11,80,80,Male,Asian,1
+34,Master,2,83,89,Female,Hispanic,1
+31,High School,4,62,68,Female,White,1
+39,Bachelor,9,79,64,Female,Asian,1
+31,Bachelor,8,69,76,Female,White,1
+25,Bachelor,11,41,74,Male,Hispanic,1
+22,Bachelor,5,80,62,Male,Hispanic,0
+39,High School,5,69,83,Male,Hispanic,0
+41,Bachelor,11,88,73,Male,Asian,1
+30,Master,0,52,72,Male,Black,0
+41,Bachelor,2,69,67,Female,Black,1
+30,Master,7,97,83,Male,White,1
+38,High School,8,74,73,Male,Black,1
+23,PhD,4,78,66,Male,White,1
+33,Master,3,59,59,Female,Asian,0
+31,Master,7,83,48,Female,White,0
+39,Master,4,91,67,Male,White,1
+35,PhD,8,67,75,Male,White,1
+36,Bachelor,8,79,56,Female,Asian,1
+44,Bachelor,7,56,80,Male,White,0
+32,Bachelor,6,68,66,Female,Black,1
+30,Master,4,67,75,Female,White,0
+27,Master,7,70,85,Male,White,1
+31,Bachelor,3,91,77,Male,Asian,1
+39,High School,7,59,74,Female,Black,1
+33,Bachelor,9,52,67,Male,White,0
+48,PhD,7,84,67,Male,Asian,1
+36,Bachelor,2,75,90,Female,Black,1
+33,Bachelor,5,70,62,Female,Asian,1
+31,Bachelor,2,86,67,Female,White,1
+29,Bachelor,1,79,61,Female,White,1
+29,PhD,11,70,60,Male,Black,1
+43,Master,5,100,91,Male,White,1
+26,Master,8,60,51,Female,Black,0
+34,Bachelor,3,77,56,Female,Asian,1
+40,Master,1,82,69,Male,Hispanic,1
+22,Bachelor,7,97,77,Female,Black,1
+52,Master,5,72,91,Male,Hispanic,1
+30,Bachelor,3,61,62,Male,White,1
+40,Bachelor,13,71,83,Male,Black,1
+37,Master,3,87,87,Male,White,1
+45,PhD,4,63,67,Male,Asian,0
+47,High School,7,91,71,Male,Asian,1
+35,Master,2,67,63,Male,Black,0
+35,Bachelor,13,66,72,Female,Hispanic,0
+37,Bachelor,4,61,66,Female,Black,0
+37,High School,2,63,73,Female,White,0
+40,Bachelor,6,64,61,Female,White,1
+36,Bachelor,4,65,66,Male,Black,1
+32,High School,0,74,54,Male,White,1
+39,Bachelor,1,52,62,Female,White,1
+24,PhD,14,78,76,Male,White,1
+25,High School,7,72,78,Female,White,0
+44,Master,7,61,70,Male,White,0
+26,Bachelor,6,66,60,Female,White,1
+26,Master,1,73,89,Male,White,1
+30,Bachelor,8,89,49,Female,White,1
+44,Bachelor,7,53,70,Male,Hispanic,0
+29,Bachelor,8,75,70,Female,White,1
+42,High School,4,50,72,Male,White,0
+33,Bachelor,5,59,57,Female,Asian,0
+32,Master,5,56,51,Female,White,0
+47,PhD,9,58,73,Male,Hispanic,1
+36,Master,9,58,51,Female,Black,0
+38,Master,5,84,80,Female,White,0
+45,Bachelor,11,100,93,Male,White,1
+26,Bachelor,4,83,69,Female,Black,1
+26,Bachelor,6,57,79,Female,Hispanic,0
+25,Bachelor,9,77,67,Female,Asian,1
+29,Bachelor,6,64,50,Male,Asian,0
+42,Bachelor,8,77,81,Male,White,1
+30,Bachelor,14,58,62,Female,Hispanic,1
+22,Bachelor,6,92,48,Female,White,1
+47,Master,0,88,66,Male,Hispanic,1
+23,Master,4,79,65,Female,Asian,0
+39,Bachelor,0,80,69,Male,Asian,0
+43,PhD,10,68,84,Male,Asian,1
+32,PhD,6,57,70,Male,White,0
+28,Bachelor,8,72,94,Male,White,1
+22,Bachelor,8,60,66,Female,White,1
+22,Bachelor,12,56,61,Male,White,1
+44,PhD,3,46,53,Female,Black,0
+40,Master,6,59,66,Female,White,1
+33,High School,8,81,68,Female,White,1
+32,Bachelor,9,60,89,Male,Hispanic,1
+37,Master,4,63,81,Male,Black,0
+25,Bachelor,10,55,68,Female,Hispanic,0
+35,Bachelor,2,55,53,Female,Hispanic,0
+30,PhD,11,83,60,Male,White,1
+39,Master,5,80,56,Female,White,1
+51,Master,6,78,77,Female,Black,1
+34,Master,3,66,91,Female,Asian,1
+28,Master,10,59,56,Female,White,0
+31,Bachelor,6,70,71,Female,Black,1
+40,Master,0,69,72,Male,White,1
+27,Bachelor,0,66,77,Female,White,1
+29,Master,0,87,52,Female,Asian,1
+36,Bachelor,5,79,80,Male,Asian,1
+24,Master,2,78,76,Male,Asian,1
+38,Bachelor,8,70,85,Male,White,1
+39,High School,4,69,54,Female,Black,0
+32,Bachelor,16,85,75,Female,White,1
+39,High School,3,88,80,Male,White,1
+29,Master,4,83,72,Female,Black,1
+35,Master,13,65,58,Male,Hispanic,1
+37,Bachelor,8,86,64,Female,Black,0
+25,Bachelor,11,70,67,Female,Black,0
+27,High School,0,79,57,Female,Asian,1
+55,High School,5,61,67,Male,Asian,0
+39,Bachelor,6,65,65,Male,White,1
+22,PhD,9,87,67,Male,White,1
+41,Bachelor,0,67,85,Male,White,0
+38,Bachelor,9,75,82,Female,White,1
+33,High School,1,51,57,Female,Black,0
+33,Bachelor,0,70,49,Female,Asian,0
+37,Bachelor,8,86,69,Female,White,1
+31,Bachelor,2,46,59,Female,White,0
+34,Bachelor,0,90,86,Female,Asian,0
+31,High School,6,86,66,Female,White,0
+33,Bachelor,8,61,57,Female,Black,1
+39,Bachelor,8,66,99,Male,Asian,1
+48,Bachelor,10,54,63,Male,Asian,1
+38,PhD,2,80,70,Male,Asian,1
+41,Bachelor,4,78,66,Female,Black,1
+38,Bachelor,0,56,76,Female,White,0
+44,Bachelor,10,85,90,Male,Asian,1
+40,Bachelor,7,69,65,Female,Asian,0
+32,Bachelor,6,73,65,Female,White,1
+35,Master,4,81,72,Male,Black,1
+28,Master,8,61,70,Male,Black,1
+29,Bachelor,4,84,63,Female,Asian,1
+34,Bachelor,4,68,94,Male,Black,1
+40,Bachelor,6,50,61,Female,Black,0
+27,PhD,6,57,69,Male,Black,1
+28,Master,0,72,68,Female,Black,0
+32,Bachelor,3,74,86,Female,Asian,1
+36,High School,6,87,56,Female,Asian,0
+22,Bachelor,9,81,57,Female,Asian,1
+31,Bachelor,5,48,80,Male,Black,1
+36,Bachelor,2,79,73,Male,White,1
+42,Bachelor,0,77,59,Male,Black,1
+28,Master,5,64,64,Female,Black,1
+30,Bachelor,12,85,55,Female,White,1
+28,Bachelor,6,66,67,Female,Black,1
+45,PhD,8,83,81,Male,White,1
+30,Bachelor,4,78,63,Male,White,1
+55,Bachelor,8,59,73,Male,Black,1
+30,Bachelor,5,78,67,Male,White,1
+24,High School,8,70,49,Female,Black,0
+47,Master,2,61,74,Male,Black,1
+51,High School,0,99,80,Male,Asian,1
+36,Bachelor,2,61,78,Female,White,1
+44,Master,7,75,80,Male,White,0
+43,Master,6,65,76,Male,Asian,1
+37,Master,3,85,70,Female,Hispanic,0
+41,Bachelor,3,53,73,Male,Asian,1
+25,High School,3,72,67,Female,White,0
+25,Master,2,59,61,Female,Asian,1
+39,Bachelor,2,46,51,Female,Asian,1
+33,Master,2,80,64,Male,Black,0
+43,Master,7,56,63,Female,White,1
+40,Master,1,40,67,Male,Black,1
+42,Bachelor,4,98,75,Male,Asian,1
+35,Bachelor,10,73,60,Male,Hispanic,1
+36,Master,5,46,75,Female,White,1
+25,Bachelor,10,75,93,Male,Asian,1
+33,Bachelor,9,72,84,Male,Hispanic,1
+32,Master,1,76,46,Female,White,0
+22,PhD,5,72,77,Male,Hispanic,1
+34,Bachelor,3,66,85,Male,Asian,1
+34,High School,12,70,66,Male,White,1
+47,Bachelor,2,66,67,Male,White,1
+40,Master,10,51,46,Male,Black,0
+26,PhD,10,76,85,Male,White,1
+30,Bachelor,10,100,80,Female,Asian,0
+44,High School,5,81,68,Male,White,1
+39,PhD,9,83,71,Male,Asian,1
+31,Bachelor,6,71,58,Female,White,0
+27,Bachelor,4,62,77,Male,Black,1
+32,PhD,5,60,36,Female,Hispanic,1
+43,High School,0,53,56,Male,Hispanic,0
+50,Master,9,58,78,Male,Black,0
+47,High School,0,63,71,Male,White,1
